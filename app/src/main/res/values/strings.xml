@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">Raphael AI</string>
+    <string name="notification_listener_label">Raphael AI Leitor de Notificações</string>
+    <string name="voice_channel_name">Escuta Contínua Raphael</string>
+    <string name="voice_channel_desc">Mantém o núcleo vocal do Raphael AI ativo em primeiro plano.</string>
+    <string name="agenda_channel_name">Agenda e Lembretes Raphael</string>
+    <string name="agenda_channel_desc">Alertas de compromissos, lembretes 5 minutos antes e alarmes.</string>
+    <string name="gemini_firebase_notice">Gemini (Firebase AI Logic) não está ativo. A usar modo de demonstração para Gemini; Pollinations e comandos locais estão operacionais.</string>
+    <string name="action_channel_name">Atalhos e Tarefas Raphael</string>
+    <string name="action_channel_desc">Notificações com atalho imediato quando uma ação é iniciada com o ecrã bloqueado.</string>
+</resources>

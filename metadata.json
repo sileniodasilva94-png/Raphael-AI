@@ -1,0 +1,6 @@
+{
+  "name": "Raphael AI",
+  "description": "Assistente pessoal inteligente holográfico com voz contínua, agentes especializados, memória persistente, agenda e controlo Android.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
